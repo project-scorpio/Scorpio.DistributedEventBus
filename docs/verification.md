@@ -52,6 +52,23 @@ ReportGenerator 读取两份测试运行生成的 OpenCover 文件，只包含�
 | `Scorpio.DistributedEventBus` | `0.1.0-preview.1` | nupkg/snupkg 均生成；含 README、MIT 表达与 net10.0 程序集 |
 | `Scorpio.DistributedEventBus.RabbitMQ` | `0.1.0-preview.1` | nupkg/snupkg 均生成；nuspec 依赖同版本核心包、RabbitMQ.Client 7.3.1 和 Logging.Abstractions 10.0.0 |
 
+## 最终 main 分支 SonarCloud 结果（2026-12-20）
+
+清理临时治理工作流后的提交 `135dcab` 先在 CI run [50647805121](https://github.com/project-scorpio/Scorpio.DistributedEventBus/actions/runs/50647805121)（16:04:29–16:07:00 UTC+8）正常完成，使重建后的 SonarCloud 项目在真实 `main` 上完成分析。随后为触发门禁复评手动运行同一提交的 CI run [50648165224](https://github.com/project-scorpio/Scorpio.DistributedEventBus/actions/runs/50648165224)（16:07:49–16:10:33 UTC+8），状态为 `success`。
+
+SonarCloud 项目 `project-scorpio_Scorpio.DistributedEventBus` 最新分析对应 `main`、提交 `135dcab`（2026-12-20 16:10:03 UTC+8），分支列表只剩真实 `main` 且 `isMain=true`：
+
+| SonarCloud 指标 | 结果 |
+| --- | --- |
+| Quality Gate | **OK**；评估条件为可靠性/安全性/可维护性评级与安全热点审查 |
+| 整体行覆盖率 | **100.0%**（0 条未覆盖行） |
+| 整体分支覆盖率 | **100.0%** |
+| 可覆盖行 / ncloc | 202 / 1308 |
+| Bug / 漏洞 / 重复行 | 0 / 0 / 0.0% |
+| 代码异味 | 50（非阻断；含构建脚本与 C# 可维护性建议） |
+
+说明：这是清除错误默认分支 `master` 后新建的分析基线，同提交再次分析时没有新增行；该次 Quality Gate 的四个条件因此不包含 `new_coverage`。上面的覆盖率是 SonarCloud 的**整体**实测值，真实 CI 侧的 ReportGenerator 另测得 270/270 行、114/114 分支，两者因 Sonar 指标范围和编译产物计数不同而数值不同。
+
 ## 尚未验证与限制
 
 - 测试使用内存中的伪连接和伪 channel，不要求 RabbitMQ 服务。尚未在本轮执行真实 RabbitMQ 互操作/确认丢失/宕机恢复验收；发布生产版本前应补充。
