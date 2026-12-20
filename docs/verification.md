@@ -54,9 +54,9 @@ ReportGenerator 读取两份测试运行生成的 OpenCover 文件，只包含�
 
 ## 最终 main 分支 SonarCloud 结果（2026-12-20）
 
-清理临时治理工作流后的提交 `135dcab` 先在 CI run [50647805121](https://github.com/project-scorpio/Scorpio.DistributedEventBus/actions/runs/50647805121)（16:04:29–16:07:00 UTC+8）正常完成，使重建后的 SonarCloud 项目在真实 `main` 上完成分析。随后为触发门禁复评手动运行同一提交的 CI run [50648165224](https://github.com/project-scorpio/Scorpio.DistributedEventBus/actions/runs/50648165224)（16:07:49–16:10:33 UTC+8），状态为 `success`。
+清理临时治理工作流后的提交 `135dcab` 先在 CI run [50647805121](https://github.com/project-scorpio/Scorpio.DistributedEventBus/actions/runs/50647805121)（16:04:29–16:07:00 UTC+8）正常完成，使重建后的 SonarCloud 项目在真实 `main` 上完成分析。随后为触发门禁复评手动运行同一提交的 CI run [50648165224](https://github.com/project-scorpio/Scorpio.DistributedEventBus/actions/runs/50648165224)（16:07:49–16:10:33 UTC+8），状态为 `success`。记录最终结果后的提交 `62ba0d4` 又由正常 `main` push 触发 CI run [50648537046](https://github.com/project-scorpio/Scorpio.DistributedEventBus/actions/runs/50648537046)（16:11:19–16:15:24 UTC+8），状态同为 `success`。
 
-SonarCloud 项目 `project-scorpio_Scorpio.DistributedEventBus` 最新分析对应 `main`、提交 `135dcab`（2026-12-20 16:10:03 UTC+8），分支列表只剩真实 `main` 且 `isMain=true`：
+SonarCloud 项目 `project-scorpio_Scorpio.DistributedEventBus` 最新分析对应 `main`、提交 `62ba0d4`（2026-12-20 16:14:54 UTC+8），分支列表只剩真实 `main` 且 `isMain=true`：
 
 | SonarCloud 指标 | 结果 |
 | --- | --- |
