@@ -1,0 +1,17 @@
+<Project>
+  <PropertyGroup>
+    <Authors>Zidan.Wang</Authors>
+    <Company>Pluto Studio</Company>
+    <Copyright>Copyright © Pluto Studio 2015-2026</Copyright>
+    <Product>Scorpio.DistributedEventBus</Product>
+    <Description>Scorpio.DistributedEventBus provides transport-agnostic publish/subscribe contracts and a durable RabbitMQ transport with retries and dead-lettering.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://project-scorpio.github.io/Scorpio.DistributedEventBus/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/project-scorpio/Scorpio.DistributedEventBus</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <StandardTargetFrameworks>net10.0</StandardTargetFrameworks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+</Project>

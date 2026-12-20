@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <ScorpioDistributedEventBusVersionMajor>0</ScorpioDistributedEventBusVersionMajor>
+    <ScorpioDistributedEventBusVersionMinor>1</ScorpioDistributedEventBusVersionMinor>
+    <ScorpioDistributedEventBusVersionPatch>0</ScorpioDistributedEventBusVersionPatch>
+    <ScorpioDistributedEventBusVersionSuffix>preview.1</ScorpioDistributedEventBusVersionSuffix>
+    <ScorpioDistributedEventBusVersionBuild>0</ScorpioDistributedEventBusVersionBuild>
+    <ScorpioDistributedEventBusVersionPrefix>$(ScorpioDistributedEventBusVersionMajor).$(ScorpioDistributedEventBusVersionMinor).$(ScorpioDistributedEventBusVersionPatch)</ScorpioDistributedEventBusVersionPrefix>
+    <ScorpioDistributedEventBusAssemblyVersion>$(ScorpioDistributedEventBusVersionPrefix).0</ScorpioDistributedEventBusAssemblyVersion>
+    <ScorpioDistributedEventBusFileVersion>$(ScorpioDistributedEventBusVersionPrefix).$(ScorpioDistributedEventBusVersionBuild)</ScorpioDistributedEventBusFileVersion>
+  </PropertyGroup>
+</Project>
